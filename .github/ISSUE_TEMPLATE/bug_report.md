@@ -1,17 +1,7 @@
 ---
-name: 🛑 Report a bug in the runner application
-about: If you have issues with GitHub Actions, please follow the "support for GitHub Actions" link, below.
-title: ''
-labels: bug
-assignees: ''
-
+name: Bug report
+about: Create a report to help us improve
 ---
-
-<!--
-👋 You're opening a bug report against the GitHub Actions **runner application**.
-
-🛑 Please stop if you're not certain that the bug you're seeing is in the runner application - if you have general problems with actions, workflows, or runners, please see the [GitHub Community Support Forum](https://github.community/c/code-to-cloud/52) which is actively monitored.  Using the forum ensures that we route your problem to the correct team.  😃
--->
 
 **Describe the bug**
 A clear and concise description of what the bug is.
@@ -19,22 +9,16 @@ A clear and concise description of what the bug is.
 **To Reproduce**
 Steps to reproduce the behavior:
 1. Go to '...'
-2. Run '....'
+2. Run '...'
 3. See error
 
 **Expected behavior**
 A clear and concise description of what you expected to happen.
 
-## Runner Version and Platform
-Version of your runner?
+**Screenshots/Logs**
+If applicable, add screenshots or logs to help explain your problem.
 
-OS of the machine running the runner? OSX/Windows/Linux/...
+**Environment (please complete the following information):**
+ - OS: [e.g. Ubuntu 22.04]
+ - Runner version: [see src/runnerversion]
 
-## What's not working?
-Please include error messages and screenshots.
-
-## Job Log Output
-If applicable, include the relevant part of the job / step log output here.  All sensitive information should already be masked out, but please double-check before pasting here.
-
-## Runner and Worker's Diagnostic Logs
-If applicable, add relevant diagnostic log information.  Logs are located in the runner's `_diag` folder. The runner logs are prefixed with `Runner_` and the worker logs are prefixed with `Worker_`. Each job run correlates to a worker log.  All sensitive information should already be masked out, but please double-check before pasting here.
